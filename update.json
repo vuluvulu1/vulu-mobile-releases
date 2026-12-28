@@ -1,7 +1,7 @@
 {
-  "version": "0.4.1",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.1.apk",
-  "sha1": "828e1321e5f2458cda14198b14f5cd4583f8c271",
-  "size": 12911125,
-  "notes": "BM Revelations gibi büyük paketlerde oyun bellek yetmediği için kapanmasın diye Java belleği telefonun RAM'ine göre sınırlandı (8 GB'lık telefonda 3 GB). Oyun açıkken başlatıcı daha az işlemci kullanır."
+  "version": "0.4.2",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.2.apk",
+  "sha1": "4b1fe145e935a4a50a7fd3a110a3c496f7d315c0",
+  "size": 12910409,
+  "notes": "RAM seçimi yine serbest (4-5 GB seçilebilir). Java'nın bellek temizleyicisi değişti: boşalan belleği Android'e geri veriyor, büyük paketler bellek yetmediği için kapanmamalı ve daha az takılmalı."
 }
