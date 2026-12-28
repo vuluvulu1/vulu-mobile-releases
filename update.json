@@ -1,7 +1,7 @@
 {
-  "version": "0.2.9",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.9.apk",
-  "sha1": "7710bf52b180349dbee31d4fd17b28d85c438b5a",
-  "size": 12867069,
-  "notes": "Derleyici iş parçacıkları baştan açık (oyun daha hızlı ısınır), spark arka plan profilcisi kapalı, raporda güvenli nokta ve Remark özetleri"
+  "version": "0.2.10",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.10.apk",
+  "sha1": "4f245ebee2cbe9544acfd3b70b7d1503c5e1a928",
+  "size": 12881605,
+  "notes": "Oyunun Java'da nerede vakit harcadığını ölçen profil; çıkıştaki 9 sn'lik donma giderildi"
 }
