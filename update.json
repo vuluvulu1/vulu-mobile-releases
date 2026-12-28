@@ -1,7 +1,7 @@
 {
-  "version": "0.2.5",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.5.apk",
-  "sha1": "d249ee083099cabe297325c2d640fcc6791c1651",
-  "size": 12849757,
-  "notes": "Raporda çökmenin nedeni artık görünüyor; Exodus'un gölgelendiricisi (BSL) telefonda kapalı başlıyor."
+  "version": "0.2.6",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.6.apk",
+  "sha1": "59d0157de5fec503051cee1328d2d660a4d4b65f",
+  "size": 12854093,
+  "notes": "Raporda önceki çökmenin asıl nedeni (ilk yükleme hatası) görünür."
 }
