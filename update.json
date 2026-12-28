@@ -1,7 +1,7 @@
 {
-  "version": "0.4.3",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.3.apk",
-  "sha1": "96522331479dc8f2908bb25948193ebe35173a7a",
-  "size": 12910321,
-  "notes": "0.4.2'de oyunun hemen çökmesi düzeltildi (yeni bellek temizleyicisi Android'in yasakladığı bir sistem çağrısı yapıyordu)."
+  "version": "0.4.4",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.4.apk",
+  "sha1": "030bfccc861e025a19d36a6773d38e173d7e27a0",
+  "size": 12917489,
+  "notes": "Bellek temizliği daha hızlı (4 iş parçacığı). Raporda belleğin neye gittiği (Java, grafik, yerel) görünüyor."
 }
