@@ -1,7 +1,7 @@
 {
-  "version": "0.2.10",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.10.apk",
-  "sha1": "4f245ebee2cbe9544acfd3b70b7d1503c5e1a928",
-  "size": 12881605,
-  "notes": "Oyunun Java'da nerede vakit harcadığını ölçen profil; çıkıştaki 9 sn'lik donma giderildi"
+  "version": "0.3.0",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.3.0.apk",
+  "sha1": "57fc2339ddac2aebffe15376b4008ac583be46ff",
+  "size": 12887281,
+  "notes": "BM Revelations II eklendi (Forge 1.20.1, ilk kurulum ~0,8 GB). Exodus listeden çıktı; dosyaları silinir, dünyaların kalır."
 }
