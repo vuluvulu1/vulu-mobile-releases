@@ -1,7 +1,7 @@
 {
-  "version": "0.2.8",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.8.apk",
-  "sha1": "9c4e6ed0dc87085b566ecd4a2b972803a2b198f2",
-  "size": 12860757,
-  "notes": "KubeJS web sunucusu kapatıldı (boşta bir çekirdeği dolduruyordu); rapor yalnız son denemenin çökmelerini gösterir"
+  "version": "0.2.9",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.9.apk",
+  "sha1": "7710bf52b180349dbee31d4fd17b28d85c438b5a",
+  "size": 12867069,
+  "notes": "Derleyici iş parçacıkları baştan açık (oyun daha hızlı ısınır), spark arka plan profilcisi kapalı, raporda güvenli nokta ve Remark özetleri"
 }
