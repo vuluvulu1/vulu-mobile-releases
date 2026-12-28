@@ -1,7 +1,7 @@
 {
-  "version": "0.2.7",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.7.apk",
-  "sha1": "0a9a30a063ce19b4b3e670b4fffea3c5471e33b7",
-  "size": 12855373,
-  "notes": "Exodus: yanlış adlı KubeJS doku bilgisi düzeltildi; mod yüklemesindeki çökme zinciri bunu izliyordu"
+  "version": "0.2.8",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.2.8.apk",
+  "sha1": "9c4e6ed0dc87085b566ecd4a2b972803a2b198f2",
+  "size": 12860757,
+  "notes": "KubeJS web sunucusu kapatıldı (boşta bir çekirdeği dolduruyordu); rapor yalnız son denemenin çökmelerini gösterir"
 }
