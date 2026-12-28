@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.3.0.apk",
-  "sha1": "57fc2339ddac2aebffe15376b4008ac583be46ff",
-  "size": 12887281,
-  "notes": "BM Revelations II eklendi (Forge 1.20.1, ilk kurulum ~0,8 GB). Exodus listeden çıktı; dosyaları silinir, dünyaların kalır."
+  "version": "0.4.0",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.0.apk",
+  "sha1": "a10ad890ff3307300f9d85cc8b1ddf552e681497",
+  "size": 12910009,
+  "notes": "NTNH (Nuclear Tech: New Horizons, Minecraft 1.7.10) eklendi: Java 21 + lwjgl3ify ile açılır."
 }
