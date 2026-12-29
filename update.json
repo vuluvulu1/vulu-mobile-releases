@@ -1,7 +1,7 @@
 {
-  "version": "0.4.7",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.7.apk",
-  "sha1": "cea926a6da20e51a9d7d3749c50149de87c687a3",
-  "size": 12931369,
-  "notes": "NTNH açılışta çökmüyor: yükleme ekranının ikinci penceresi kapatıldı"
+  "version": "0.4.8",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.8.apk",
+  "sha1": "94125df45ffe2ae2d51d4e0dbb6e5734e6f7097a",
+  "size": 12932605,
+  "notes": "NTNH: Android'de yüklenemeyen 3 mod (Curvy Pipes, Minemoticon, e4mc) çıkarıldı"
 }
