@@ -1,7 +1,7 @@
 {
-  "version": "0.4.6",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.6.apk",
-  "sha1": "5e82394ea12406093f083a98a8c37f8639f6633e",
-  "size": 12927481,
-  "notes": "Yeni hafif teknik paket: Verdant Idea (Mekanism, Thermal, IE, AE2, Tinkers). 3 GB ile oyna."
+  "version": "0.4.7",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.7.apk",
+  "sha1": "cea926a6da20e51a9d7d3749c50149de87c687a3",
+  "size": 12931369,
+  "notes": "NTNH açılışta çökmüyor: yükleme ekranının ikinci penceresi kapatıldı"
 }
