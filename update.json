@@ -1,7 +1,7 @@
 {
-  "version": "0.4.8",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.8.apk",
-  "sha1": "94125df45ffe2ae2d51d4e0dbb6e5734e6f7097a",
-  "size": 12932605,
-  "notes": "NTNH: Android'de yüklenemeyen 3 mod (Curvy Pipes, Minemoticon, e4mc) çıkarıldı"
+  "version": "0.4.9",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.9.apk",
+  "sha1": "4f33d9e5f5c2b32228e08a4f129f15f774931048",
+  "size": 12938397,
+  "notes": "Yeni paket: Dejojo's Oritech Pack (hafif teknik, grind'sız, 75 mod)"
 }
