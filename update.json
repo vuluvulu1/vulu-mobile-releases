@@ -1,7 +1,7 @@
 {
-  "version": "0.5.0",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.5.0.apk",
-  "sha1": "869e6e540069f7e3d4531bc5ff4fad1bdbfe763a",
-  "size": 12852265,
-  "notes": "0.5.0: Artık yalnız Nuclear Tech: New Horizons var. Curvy Pipes geri döndü (telefonda açılamazsa kendiliğinden kapanır). NTNH telefona göre ayarlandı: dinamik ışık, sis, ses yankısı, menü bulanıklığı kapalı, daha az parçacık. Yeni ekran tuşları (simgeli) ve menülerde fare kipi: imleç ekranda görünür, parmakla kaydırılır, dokununca tıklar."
+  "version": "0.5.1",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.5.1.apk",
+  "sha1": "f7fe3ef1c512020cdf47bdb183a8d993504d394c",
+  "size": 12867113,
+  "notes": "0.5.1: NTNH'de dünyaya girince bir çekirdeği sürekli meşgul eden NEI otomatik favori taraması kapatıldı. Gölgelendirici önbelleği açıldı: ikinci açılıştan itibaren dünyaya giriş daha az takılır. Rapora ayrıntı eklendi."
 }
