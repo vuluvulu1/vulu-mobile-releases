@@ -1,7 +1,7 @@
 {
-  "version": "0.4.9",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.4.9.apk",
-  "sha1": "4f33d9e5f5c2b32228e08a4f129f15f774931048",
-  "size": 12938397,
-  "notes": "Yeni paket: Dejojo's Oritech Pack (hafif teknik, grind'sız, 75 mod)"
+  "version": "0.5.0",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.5.0.apk",
+  "sha1": "869e6e540069f7e3d4531bc5ff4fad1bdbfe763a",
+  "size": 12852265,
+  "notes": "0.5.0: Artık yalnız Nuclear Tech: New Horizons var. Curvy Pipes geri döndü (telefonda açılamazsa kendiliğinden kapanır). NTNH telefona göre ayarlandı: dinamik ışık, sis, ses yankısı, menü bulanıklığı kapalı, daha az parçacık. Yeni ekran tuşları (simgeli) ve menülerde fare kipi: imleç ekranda görünür, parmakla kaydırılır, dokununca tıklar."
 }
