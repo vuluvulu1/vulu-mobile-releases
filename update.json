@@ -1,7 +1,7 @@
 {
-  "version": "0.5.1",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.5.1.apk",
-  "sha1": "f7fe3ef1c512020cdf47bdb183a8d993504d394c",
-  "size": 12867113,
-  "notes": "0.5.1: NTNH'de dünyaya girince bir çekirdeği sürekli meşgul eden NEI otomatik favori taraması kapatıldı. Gölgelendirici önbelleği açıldı: ikinci açılıştan itibaren dünyaya giriş daha az takılır. Rapora ayrıntı eklendi."
+  "version": "0.5.2",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.5.2.apk",
+  "sha1": "cc838c1d437aa8c6b3480aa44942385256f26d97",
+  "size": 12868177,
+  "notes": "0.5.2: Xaero dünya haritasının dokuları artık kaydediliyor (her saniye onlarca hata veriyordu). Oyunu saniyelerce donduran duruşların bir kısmı kapatıldı; kalanların nedeni rapora yazılıyor."
 }
