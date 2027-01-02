@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.6.0.apk",
-  "sha1": "db2d677423b37c1ea985f383f85697830ddebce0",
-  "size": 12944657,
-  "notes": "0.6.0: Uygulama artık oyun gibi açılır: simgeye bas, vulu açılış animasyonundan sonra oyun kendiliğinden başlar. Ayarlar sağ üstte. Oyundan çıkınca uygulama da kapanır. Adı vulu NTNH oldu."
+  "version": "0.6.1",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.6.1.apk",
+  "sha1": "7e64035f89dc005fbf7b908553cf4b83dc77c389",
+  "size": 12951236,
+  "notes": "0.6.1: Yeni simge: vulu'nun VL işareti NTNH renkleriyle (lav V, taş L, kırmızı zemin)."
 }
