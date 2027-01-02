@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
-  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.5.2.apk",
-  "sha1": "cc838c1d437aa8c6b3480aa44942385256f26d97",
-  "size": 12868177,
-  "notes": "0.5.2: Xaero dünya haritasının dokuları artık kaydediliyor (her saniye onlarca hata veriyordu). Oyunu saniyelerce donduran duruşların bir kısmı kapatıldı; kalanların nedeni rapora yazılıyor."
+  "version": "0.5.3",
+  "url": "https://raw.githubusercontent.com/vuluvulu1/vulu-mobile-releases/main/apk/vulu-mobile-0.5.3.apk",
+  "sha1": "eeb5fd684765d8d967cb05bb5a76bf2143b7ba49",
+  "size": 12874165,
+  "notes": "0.5.3: Oyun kapanınca deneme raporu kendiliğinden vulu sunucusuna gönderilir; artık kopyalayıp atmana gerek yok. Paylaş düğmesi duruyor."
 }
